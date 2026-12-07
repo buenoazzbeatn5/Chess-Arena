@@ -1,0 +1,1 @@
+const {contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('arenaDesktop',{load:()=>ipcRenderer.invoke('arena:load'),save:t=>ipcRenderer.invoke('arena:save',t),fullscreen:()=>ipcRenderer.invoke('arena:fullscreen'),checkUpdates:()=>ipcRenderer.invoke('arena:checkUpdates')});
