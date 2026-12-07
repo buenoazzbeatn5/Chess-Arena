@@ -1,0 +1,12 @@
+{
+  "version": "10.8.1",
+  "from": "10.8.0",
+  "commit": "06a79f42a4c252b1d2a0321b6c663a799cdcb586",
+  "files": [
+    {
+      "path": "release-info.json",
+      "sha256": "e6b9841f5b519d3b0ed524e9338313ed6bab4d49962c327fcde7e9385d0685eb",
+      "size": 95
+    }
+  ]
+}
