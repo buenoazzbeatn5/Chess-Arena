@@ -17,7 +17,7 @@ try {
  if ($LASTEXITCODE -ne 0) { throw 'Extraction failed.' }
  $pkg = Get-Content (Join-Path $app 'package.json') -Raw | ConvertFrom-Json
  if ($pkg.name -ne 'chess-arena' -or $pkg.main -ne 'main.js') { throw 'Not the expected Chess Arena desktop shell.' }
- $base = 'https://raw.githubusercontent.com/buenoazzbeatn5/Chess-Arena/f3f369f97a344b04b02ba72c8873db5a59954675/desktop/'
+ $base = 'https://raw.githubusercontent.com/buenoazzbeatn5/Chess-Arena/9fd9ffe26397d98b777a8d6ba8fafa38fdb5c4c1/desktop/'
  foreach ($entry in @(@{remote='managed-main.js';local='main.js'},@{remote='managed-preload.js';local='preload.js'},@{remote='index.html';local='index.html'})) {
   Invoke-WebRequest -UseBasicParsing -Uri ($base+$entry.remote) -OutFile (Join-Path $app $entry.local)
  }
